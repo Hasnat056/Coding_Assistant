@@ -1,0 +1,13 @@
+.idea
+
+.venv
+
+.claude
+
+CLAUDE.md
+
+testfiles
+
+vgcore.*
+
+__pycache__/
