@@ -11,3 +11,6 @@ testfiles
 vgcore.*
 
 __pycache__/
+
+plots/features.csv
+plots/features_normalized.csv

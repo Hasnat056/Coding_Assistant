@@ -71,7 +71,7 @@ class StaticAnalyzer:
 
         # FIX S3: Count comment LINES, not comment blocks
         comment_lines = self._count_comment_lines()
-        comment_ratio = comment_lines / max(self.lizard_result.nloc, 1)
+        comment_ratio = comment_lines / max(self.lizard_result.lines, 1)
 
         # FIX S13: Include floating-point numbers and negative numbers
         magic_numbers = self._count_magic_numbers(code_no_strings)
